@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.2](https://github.com/topicusonderwijs/otel-collector-distributions/compare/otelcol-splunk-v0.2.1...otelcol-splunk-v0.2.2) (2026-12-04)
+
+
+### Dependencies
+
+* **deps:** update opentelemetry-collector (otelcol-splunk) ([#249](https://github.com/topicusonderwijs/otel-collector-distributions/issues/249)) ([d927c53](https://github.com/topicusonderwijs/otel-collector-distributions/commit/d927c536f8f7b0e269e82e5b19437fed284141c2))
+* **deps:** update opentelemetry-collector (otelcol-splunk) ([#254](https://github.com/topicusonderwijs/otel-collector-distributions/issues/254)) ([deb5b48](https://github.com/topicusonderwijs/otel-collector-distributions/commit/deb5b48066dd06c14cad11b62d1a503a63ed8cf1))
+* **deps:** update opentelemetry-collector (otelcol-splunk) ([#260](https://github.com/topicusonderwijs/otel-collector-distributions/issues/260)) ([7ece783](https://github.com/topicusonderwijs/otel-collector-distributions/commit/7ece7833f916a40d530867752b2af42ad5b9abcf))
+* **deps:** update opentelemetry-collector to v0.165.1 (otelcol-splunk) ([#257](https://github.com/topicusonderwijs/otel-collector-distributions/issues/257)) ([c5ba24a](https://github.com/topicusonderwijs/otel-collector-distributions/commit/c5ba24a0eb2d088ed0d2e3acbe958b71020515cf))
+
 ## [0.2.1](https://github.com/topicusonderwijs/otel-collector-distributions/compare/otelcol-splunk-v0.2.0...otelcol-splunk-v0.2.1) (2026-10-19)
 
 
